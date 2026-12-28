@@ -1,0 +1,22 @@
+{
+  "sample": {
+    "id": "1992-12-09T00:35_Europe/Brussels",
+    "birthdate": "1992-12-09",
+    "birthtime": "00:35",
+    "timezone": "Europe/Brussels",
+    "lat": 50.8505,
+    "lng": 4.3488,
+    "city": "Brussels",
+    "year": 1992
+  },
+  "utc": "1992-12-08T23:35:00+00:00",
+  "julian_day_ut": 2448965.482638889,
+  "approx_solar_longitude": 257.1509349174921,
+  "fixture_solar_longitude": 257.15120566666667,
+  "absolute_solar_error_degrees": 0.000270749174546836,
+  "approx_design_jd": 2448877.157652407,
+  "approx_design_utc": "1992-09-11T15:47:01.167961+00:00",
+  "solar_arc_degrees": 87.99999999990041,
+  "method": "low-order Sun-only estimate plus preserved external fixture; full planetary ephemeris not independently executed",
+  "dependency_status": "npm offline installation ENOTCACHED; optional swisseph unavailable"
+}

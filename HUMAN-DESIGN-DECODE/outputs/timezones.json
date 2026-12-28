@@ -1,0 +1,42 @@
+[
+  {
+    "local": "1992-12-09T00:35",
+    "zone": "Europe/Brussels",
+    "utc": "1992-12-08T23:35:00+00:00",
+    "ambiguous": false,
+    "jd": 2448965.482638889
+  },
+  {
+    "local": "2000-01-01T12:00",
+    "zone": "UTC",
+    "utc": "2000-01-01T12:00:00+00:00",
+    "ambiguous": false,
+    "jd": 2451545.0
+  },
+  {
+    "local": "2024-10-27T01:30",
+    "zone": "Europe/London",
+    "utc": "2024-10-27T00:30:00+00:00",
+    "ambiguous": true,
+    "jd": 2460610.5208333335
+  },
+  {
+    "local": "1944-07-01T12:00",
+    "zone": "Europe/London",
+    "utc": "1944-07-01T10:00:00+00:00",
+    "ambiguous": false,
+    "jd": 2431272.9166666665
+  },
+  {
+    "local": "1986-01-02T12:00",
+    "zone": "Asia/Kathmandu",
+    "utc": "1986-01-02T06:15:00+00:00",
+    "ambiguous": false,
+    "jd": 2446432.7604166665
+  },
+  {
+    "local": "2024-03-31T01:30",
+    "zone": "Europe/London",
+    "status": "nonexistent local time"
+  }
+]

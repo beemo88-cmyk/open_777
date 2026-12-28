@@ -1,0 +1,41 @@
+{
+  "source_files": 62,
+  "hexagrams": 64,
+  "trigrams": 8,
+  "line_grid": 384,
+  "channels": 36,
+  "reference_activations": 26,
+  "gate_matches": 26,
+  "line_matches": 25,
+  "reference_mismatches": [
+    {
+      "key": "p_mercury",
+      "stream": "personality",
+      "longitude": 236.40284272222223,
+      "reference_gate": 14,
+      "reference_line": 3,
+      "gate": 14,
+      "line": 2,
+      "color": 6
+    }
+  ],
+  "midpoint_pairs": 325,
+  "ambiguous_midpoints": 4,
+  "png_files": 4,
+  "unique_pngs": 3,
+  "font_glyphs": 144,
+  "font_mapped_codepoints": 143,
+  "bridge_matched_cells": 17,
+  "bridge_unmatched_cells": 0,
+  "nexus_counts": {
+    "node": 5908,
+    "edge": 9902,
+    "hd_gate": 64,
+    "hd_channel": 36,
+    "hd_line": 384,
+    "hd_source": 62,
+    "hd_bridge": 11,
+    "hd_bridge_cell": 17,
+    "hd_candidate_gate": 176
+  }
+}

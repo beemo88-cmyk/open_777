@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<rect width="800" height="800" fill="#f4f1e9"/>
+<circle cx="400" cy="400" r="330" fill="none" stroke="#30464c" stroke-width="3"/>
+<circle cx="400" cy="400" r="285" fill="none" stroke="#a9a79d"/>
+<text x="400.00" y="90.00" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">55</text>
+<text x="430.39" y="91.49" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">37</text>
+<text x="460.48" y="95.96" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">63</text>
+<text x="489.99" y="103.35" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">22</text>
+<text x="518.63" y="113.60" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">36</text>
+<text x="546.13" y="126.60" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">25</text>
+<text x="572.23" y="142.24" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">17</text>
+<text x="596.66" y="160.37" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">21</text>
+<text x="619.20" y="180.80" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">51</text>
+<text x="639.63" y="203.34" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">42</text>
+<text x="657.76" y="227.77" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="673.40" y="253.87" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">27</text>
+<text x="686.40" y="281.37" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">24</text>
+<text x="696.65" y="310.01" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="704.04" y="339.52" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">23</text>
+<text x="708.51" y="369.61" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">8</text>
+<text x="710.00" y="400.00" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">20</text>
+<text x="708.51" y="430.39" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">16</text>
+<text x="704.04" y="460.48" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">35</text>
+<text x="696.65" y="489.99" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">45</text>
+<text x="686.40" y="518.63" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">12</text>
+<text x="673.40" y="546.13" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">15</text>
+<text x="657.76" y="572.23" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">52</text>
+<text x="639.63" y="596.66" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">39</text>
+<text x="619.20" y="619.20" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">53</text>
+<text x="596.66" y="639.63" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">62</text>
+<text x="572.23" y="657.76" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">56</text>
+<text x="546.13" y="673.40" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">31</text>
+<text x="518.63" y="686.40" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">33</text>
+<text x="489.99" y="696.65" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">7</text>
+<text x="460.48" y="704.04" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="430.39" y="708.51" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">29</text>
+<text x="400.00" y="710.00" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">59</text>
+<text x="369.61" y="708.51" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">40</text>
+<text x="339.52" y="704.04" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">64</text>
+<text x="310.01" y="696.65" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">47</text>
+<text x="281.37" y="686.40" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="253.87" y="673.40" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">46</text>
+<text x="227.77" y="657.76" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">18</text>
+<text x="203.34" y="639.63" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">48</text>
+<text x="180.80" y="619.20" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">57</text>
+<text x="160.37" y="596.66" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">32</text>
+<text x="142.24" y="572.23" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">50</text>
+<text x="126.60" y="546.13" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">28</text>
+<text x="113.60" y="518.63" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">44</text>
+<text x="103.35" y="489.99" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="95.96" y="460.48" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">43</text>
+<text x="91.49" y="430.39" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">14</text>
+<text x="90.00" y="400.00" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">34</text>
+<text x="91.49" y="369.61" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">9</text>
+<text x="95.96" y="339.52" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">5</text>
+<text x="103.35" y="310.01" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">26</text>
+<text x="113.60" y="281.37" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">11</text>
+<text x="126.60" y="253.87" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">10</text>
+<text x="142.24" y="227.77" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">58</text>
+<text x="160.37" y="203.34" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">38</text>
+<text x="180.80" y="180.80" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">54</text>
+<text x="203.34" y="160.37" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">61</text>
+<text x="227.77" y="142.24" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">60</text>
+<text x="253.87" y="126.60" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">41</text>
+<text x="281.37" y="113.60" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">19</text>
+<text x="310.01" y="103.35" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">13</text>
+<text x="339.52" y="95.96" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">49</text>
+<text x="369.61" y="91.49" fill="#213942" font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">30</text>
+<text x="400" y="390" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#213942">64-gate sequence</text>
+<text x="400" y="420" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#30464c">Order only · not calibrated longitude</text>
+</svg>

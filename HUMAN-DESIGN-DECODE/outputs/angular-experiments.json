@@ -1,0 +1,107 @@
+{
+  "samples": 36000,
+  "gates": 64,
+  "legacy_colors": [
+    1
+  ],
+  "proposed_colors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "color_vectors": [
+    {
+      "longitude": 330.2447916666667,
+      "legacy": {
+        "gate": 55,
+        "line": 1,
+        "color": 1
+      },
+      "proposed": {
+        "gate": 55,
+        "line": 1,
+        "color": 1
+      }
+    },
+    {
+      "longitude": 330.4010416666667,
+      "legacy": {
+        "gate": 55,
+        "line": 1,
+        "color": 1
+      },
+      "proposed": {
+        "gate": 55,
+        "line": 1,
+        "color": 2
+      }
+    },
+    {
+      "longitude": 330.5572916666667,
+      "legacy": {
+        "gate": 55,
+        "line": 1,
+        "color": 1
+      },
+      "proposed": {
+        "gate": 55,
+        "line": 1,
+        "color": 3
+      }
+    },
+    {
+      "longitude": 330.7135416666667,
+      "legacy": {
+        "gate": 55,
+        "line": 1,
+        "color": 1
+      },
+      "proposed": {
+        "gate": 55,
+        "line": 1,
+        "color": 4
+      }
+    },
+    {
+      "longitude": 330.8697916666667,
+      "legacy": {
+        "gate": 55,
+        "line": 1,
+        "color": 1
+      },
+      "proposed": {
+        "gate": 55,
+        "line": 1,
+        "color": 5
+      }
+    },
+    {
+      "longitude": 331.0260416666667,
+      "legacy": {
+        "gate": 55,
+        "line": 1,
+        "color": 1
+      },
+      "proposed": {
+        "gate": 55,
+        "line": 1,
+        "color": 6
+      }
+    }
+  ],
+  "antipodal": {
+    "legacy_0_180": 270,
+    "legacy_180_0": 90,
+    "proposed": {
+      "longitude": null,
+      "alternatives": [
+        90,
+        270
+      ],
+      "ambiguous": true
+    }
+  }
+}

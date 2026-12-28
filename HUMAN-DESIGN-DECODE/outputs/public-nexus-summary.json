@@ -1,0 +1,80 @@
+{
+  "database": "public-nexus.sqlite3",
+  "scope": "public sources only; not the full private v3 index",
+  "counts": {
+    "gate": 64,
+    "line": 384,
+    "channel": 36,
+    "taoism_cell": 17,
+    "candidate_trigram": 11,
+    "candidate_gate": 176,
+    "source": 5
+  },
+  "fixture_gates_matched": 26,
+  "fixture_lines_matched": 25,
+  "reference_midpoint_pairs": 325,
+  "reference_graph": {
+    "activated_gates": [
+      6,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      20,
+      22,
+      26,
+      38,
+      43,
+      45,
+      47,
+      48,
+      54,
+      56,
+      60,
+      63,
+      64
+    ],
+    "channels": [
+      [
+        11,
+        56
+      ],
+      [
+        12,
+        22
+      ],
+      [
+        47,
+        64
+      ]
+    ],
+    "defined_centers": [
+      "head",
+      "ajna",
+      "throat",
+      "solarplexus"
+    ],
+    "open_centers": [
+      "g",
+      "heart",
+      "sacral",
+      "spleen",
+      "root"
+    ],
+    "groups": [
+      [
+        "head",
+        "ajna",
+        "throat",
+        "solarplexus"
+      ]
+    ],
+    "definition": "single",
+    "type": "Manifestor",
+    "authority": "Emotional"
+  },
+  "integrity_check": "ok",
+  "foreign_key_check": "ok"
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "path": "assets/site-demo.png",
+    "sha256": "26198e58d5154f702b9ef331feaae45554ac0693ff2a3f6903af964febf53a6b",
+    "width": 2732,
+    "height": 3280,
+    "mode": "RGB",
+    "chunk_counts": {
+      "IHDR": 1,
+      "IDAT": 279,
+      "IEND": 1
+    },
+    "invalid_crc_offsets": [],
+    "trailing_bytes": 0,
+    "pixel_lsb_statistics": [
+      {
+        "channel": "R",
+        "pixels": 8960960,
+        "lsb_ones": 6210853,
+        "lsb_one_fraction": 0.6931012971824447,
+        "even_odd_pair_chi_square": 5795626.040778338,
+        "nonempty_pairs": 128
+      },
+      {
+        "channel": "G",
+        "pixels": 8960960,
+        "lsb_ones": 6297088,
+        "lsb_one_fraction": 0.7027247080669928,
+        "even_odd_pair_chi_square": 5926846.89775669,
+        "nonempty_pairs": 128
+      },
+      {
+        "channel": "B",
+        "pixels": 8960960,
+        "lsb_ones": 3484268,
+        "lsb_one_fraction": 0.38882753633539263,
+        "even_odd_pair_chi_square": 5820488.626402935,
+        "nonempty_pairs": 128
+      }
+    ],
+    "interpretation": "Descriptive statistics only, neither proof nor exclusion of steganography."
+  },
+  {
+    "path": "assets/site-hero-light.png",
+    "sha256": "3840edf7824d93fd8316f84976e08036aa703bc571c7d09f482a93d57024a2ff",
+    "width": 2732,
+    "height": 1720,
+    "mode": "RGB",
+    "chunk_counts": {
+      "IHDR": 1,
+      "IDAT": 206,
+      "IEND": 1
+    },
+    "invalid_crc_offsets": [],
+    "trailing_bytes": 0,
+    "pixel_lsb_statistics": [
+      {
+        "channel": "R",
+        "pixels": 4699040,
+        "lsb_ones": 3945212,
+        "lsb_one_fraction": 0.8395782968436106,
+        "even_odd_pair_chi_square": 2385483.86681101,
+        "nonempty_pairs": 115
+      },
+      {
+        "channel": "G",
+        "pixels": 4699040,
+        "lsb_ones": 995145,
+        "lsb_one_fraction": 0.21177623514590213,
+        "even_odd_pair_chi_square": 3196602.7917832346,
+        "nonempty_pairs": 117
+      },
+      {
+        "channel": "B",
+        "pixels": 4699040,
+        "lsb_ones": 810368,
+        "lsb_one_fraction": 0.1724539480404508,
+        "even_odd_pair_chi_square": 3116596.0001912834,
+        "nonempty_pairs": 109
+      }
+    ],
+    "interpretation": "Descriptive statistics only, neither proof nor exclusion of steganography."
+  },
+  {
+    "path": "assets/site-hero.png",
+    "sha256": "8f31a065d1a462fbfc0599fdc5a413ffcb704bfd58a612f9014977346fa7fc2a",
+    "width": 2732,
+    "height": 1720,
+    "mode": "RGB",
+    "chunk_counts": {
+      "IHDR": 1,
+      "IDAT": 207,
+      "IEND": 1
+    },
+    "invalid_crc_offsets": [],
+    "trailing_bytes": 0,
+    "pixel_lsb_statistics": [
+      {
+        "channel": "R",
+        "pixels": 4699040,
+        "lsb_ones": 3785591,
+        "lsb_one_fraction": 0.8056094436310395,
+        "even_odd_pair_chi_square": 3092987.9970448525,
+        "nonempty_pairs": 124
+      },
+      {
+        "channel": "G",
+        "pixels": 4699040,
+        "lsb_ones": 3825421,
+        "lsb_one_fraction": 0.8140856430249583,
+        "even_odd_pair_chi_square": 3113455.7095160587,
+        "nonempty_pairs": 124
+      },
+      {
+        "channel": "B",
+        "pixels": 4699040,
+        "lsb_ones": 930823,
+        "lsb_one_fraction": 0.19808790731723927,
+        "even_odd_pair_chi_square": 2570979.597977974,
+        "nonempty_pairs": 121
+      }
+    ],
+    "interpretation": "Descriptive statistics only, neither proof nor exclusion of steganography."
+  },
+  {
+    "path": "site/og.png",
+    "sha256": "8f31a065d1a462fbfc0599fdc5a413ffcb704bfd58a612f9014977346fa7fc2a",
+    "width": 2732,
+    "height": 1720,
+    "mode": "RGB",
+    "chunk_counts": {
+      "IHDR": 1,
+      "IDAT": 207,
+      "IEND": 1
+    },
+    "invalid_crc_offsets": [],
+    "trailing_bytes": 0,
+    "pixel_lsb_statistics": [
+      {
+        "channel": "R",
+        "pixels": 4699040,
+        "lsb_ones": 3785591,
+        "lsb_one_fraction": 0.8056094436310395,
+        "even_odd_pair_chi_square": 3092987.9970448525,
+        "nonempty_pairs": 124
+      },
+      {
+        "channel": "G",
+        "pixels": 4699040,
+        "lsb_ones": 3825421,
+        "lsb_one_fraction": 0.8140856430249583,
+        "even_odd_pair_chi_square": 3113455.7095160587,
+        "nonempty_pairs": 124
+      },
+      {
+        "channel": "B",
+        "pixels": 4699040,
+        "lsb_ones": 930823,
+        "lsb_one_fraction": 0.19808790731723927,
+        "even_odd_pair_chi_square": 2570979.597977974,
+        "nonempty_pairs": 121
+      }
+    ],
+    "interpretation": "Descriptive statistics only, neither proof nor exclusion of steganography."
+  }
+]

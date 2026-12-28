@@ -1,0 +1,29 @@
+test_actual_javascript_modules (test_lab.LabTests.test_actual_javascript_modules) ... ok
+test_all_colors (test_lab.LabTests.test_all_colors) ... ok
+test_antipodal (test_lab.LabTests.test_antipodal) ... ok
+test_bridge (test_lab.LabTests.test_bridge) ... ok
+test_channels (test_lab.LabTests.test_channels) ... ok
+test_fixture_sun (test_lab.LabTests.test_fixture_sun) ... ok
+test_font (test_lab.LabTests.test_font) ... ok
+test_gate_map (test_lab.LabTests.test_gate_map) ... ok
+test_golden (test_lab.LabTests.test_golden) ... ok
+test_graph (test_lab.LabTests.test_graph) ... ok
+test_invalid_gap (test_lab.LabTests.test_invalid_gap) ... ok
+test_known_line_disagreement_preserved (test_lab.LabTests.test_known_line_disagreement_preserved) ... ok
+test_line_grid (test_lab.LabTests.test_line_grid) ... ok
+test_matrix (test_lab.LabTests.test_matrix) ... ok
+test_nexus_integrity (test_lab.LabTests.test_nexus_integrity) ... ok
+test_overlap (test_lab.LabTests.test_overlap) ... ok
+test_png (test_lab.LabTests.test_png) ... ok
+test_reference_gates (test_lab.LabTests.test_reference_gates) ... ok
+test_shortest_arc (test_lab.LabTests.test_shortest_arc) ... ok
+test_solar_arc (test_lab.LabTests.test_solar_arc) ... ok
+test_source_manifest (test_lab.LabTests.test_source_manifest) ... ok
+test_utc_j2000 (test_lab.LabTests.test_utc_j2000) ... ok
+test_wheel_is_permutation (test_lab.LabTests.test_wheel_is_permutation) ... ok
+test_wrap (test_lab.LabTests.test_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.123s
+
+OK

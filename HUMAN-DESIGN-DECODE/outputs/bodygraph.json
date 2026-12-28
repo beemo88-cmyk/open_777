@@ -1,0 +1,63 @@
+{
+  "activated_gates": [
+    6,
+    11,
+    12,
+    13,
+    14,
+    15,
+    19,
+    20,
+    22,
+    26,
+    38,
+    43,
+    45,
+    47,
+    48,
+    54,
+    56,
+    60,
+    63,
+    64
+  ],
+  "channels": [
+    [
+      11,
+      56
+    ],
+    [
+      12,
+      22
+    ],
+    [
+      47,
+      64
+    ]
+  ],
+  "defined_centers": [
+    "head",
+    "ajna",
+    "throat",
+    "solarplexus"
+  ],
+  "open_centers": [
+    "g",
+    "heart",
+    "sacral",
+    "spleen",
+    "root"
+  ],
+  "groups": [
+    [
+      "head",
+      "ajna",
+      "throat",
+      "solarplexus"
+    ]
+  ],
+  "definition": "single",
+  "type": "Manifestor",
+  "authority": "Emotional",
+  "profile": "1/3"
+}

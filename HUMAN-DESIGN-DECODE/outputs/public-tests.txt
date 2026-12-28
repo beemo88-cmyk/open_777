@@ -1,0 +1,11 @@
+test_ambiguity (test_public.PublicTests.test_ambiguity) ... ok
+test_bodygraph (test_public.PublicTests.test_bodygraph) ... ok
+test_color (test_public.PublicTests.test_color) ... ok
+test_fixture (test_public.PublicTests.test_fixture) ... ok
+test_public_database (test_public.PublicTests.test_public_database) ... ok
+test_wheel (test_public.PublicTests.test_wheel) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
