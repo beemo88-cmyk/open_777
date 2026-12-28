@@ -1,0 +1,265 @@
+[
+  {
+    "category": "0",
+    "csv_line_end": 2,
+    "column": "46- System of Taoism",
+    "source_value": "The Tao or Great Extreme of the Yi King",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "1",
+    "csv_line_end": 3,
+    "column": "46- System of Taoism",
+    "source_value": "Shang Ti (also the Tao)",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "2",
+    "csv_line_end": 4,
+    "column": "46- System of Taoism",
+    "source_value": "The Yang and Khien",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Khien",
+        "candidate_trigram": "heaven",
+        "binary_top_to_bottom": "111",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "3",
+    "csv_line_end": 5,
+    "column": "46- System of Taoism",
+    "source_value": "Kwan-se-on, The Yin and Khwan",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Khwan",
+        "candidate_trigram": "earth",
+        "binary_top_to_bottom": "000",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "6",
+    "csv_line_end": 8,
+    "column": "46- System of Taoism",
+    "source_value": "Li",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Li",
+        "candidate_trigram": "fire",
+        "binary_top_to_bottom": "101",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "10",
+    "csv_line_end": 14,
+    "column": "46- System of Taoism",
+    "source_value": "Khan",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Khan",
+        "candidate_trigram": "water",
+        "binary_top_to_bottom": "010",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "11",
+    "csv_line_end": 15,
+    "column": "46- System of Taoism",
+    "source_value": "Sun",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "12",
+    "csv_line_end": 16,
+    "column": "46- System of Taoism",
+    "source_value": "Sun",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "13",
+    "csv_line_end": 17,
+    "column": "46- System of Taoism",
+    "source_value": "Kan and Khwan",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Khwan",
+        "candidate_trigram": "earth",
+        "binary_top_to_bottom": "000",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": true,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "14",
+    "csv_line_end": 18,
+    "column": "46- System of Taoism",
+    "source_value": "Tui",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Tui",
+        "candidate_trigram": "lake",
+        "binary_top_to_bottom": "011",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "21",
+    "csv_line_end": 26,
+    "column": "46- System of Taoism",
+    "source_value": "Li",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Li",
+        "candidate_trigram": "fire",
+        "binary_top_to_bottom": "101",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "23",
+    "csv_line_end": 28,
+    "column": "46- System of Taoism",
+    "source_value": "Tui",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Tui",
+        "candidate_trigram": "lake",
+        "binary_top_to_bottom": "011",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "27",
+    "csv_line_end": 32,
+    "column": "46- System of Taoism",
+    "source_value": "Kan",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [],
+    "unresolved_kan": true,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "30",
+    "csv_line_end": 35,
+    "column": "46- System of Taoism",
+    "source_value": "Li and Khien",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Khien",
+        "candidate_trigram": "heaven",
+        "binary_top_to_bottom": "111",
+        "status": "candidate_requires_edition_review"
+      },
+      {
+        "term": "Li",
+        "candidate_trigram": "fire",
+        "binary_top_to_bottom": "101",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "31",
+    "csv_line_end": 37,
+    "column": "46- System of Taoism",
+    "source_value": "Kan",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [],
+    "unresolved_kan": true,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "32",
+    "csv_line_end": 38,
+    "column": "46- System of Taoism",
+    "source_value": "Khan",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [
+      {
+        "term": "Khan",
+        "candidate_trigram": "water",
+        "binary_top_to_bottom": "010",
+        "status": "candidate_requires_edition_review"
+      }
+    ],
+    "unresolved_kan": false,
+    "status": "source_attestation_only"
+  },
+  {
+    "category": "32 bis",
+    "csv_line_end": 39,
+    "column": "46- System of Taoism",
+    "source_value": "Kan",
+    "source_url": "https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv",
+    "source_git_blob": "c30eee89e1988ff42946a14d4ad0595525dc2158",
+    "candidate_links": [],
+    "unresolved_kan": true,
+    "status": "source_attestation_only"
+  }
+]

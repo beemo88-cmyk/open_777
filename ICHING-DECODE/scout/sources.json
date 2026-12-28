@@ -1,0 +1,7 @@
+[
+ {"id":"SRC-ICHING","url":"https://github.com/adamblvck/iching-wilhelm-dataset/tree/master","tree_sha":"3a398b51451cdd9632f87b43ca51be79a777b3e7","retrieved":"2026-12-28","use":"source facts, structural audit and asset metadata; not full text redistribution"},
+ {"id":"SRC-UNICODE","url":"https://www.unicode.org/Public/17.0.0/charts/PDF/U4DC0.pdf","use":"hexagram code point block"},
+ {"id":"SRC-NCBI","url":"https://www.ncbi.nlm.nih.gov/datasets/docs/v2/data-processing/taxonomy-processing/genetic-codes/","use":"translation table 1, standard code; other genetic codes exist"},
+ {"id":"SRC-PUBLISHER","url":"https://press.princeton.edu/books/hardcover/9780691097503/the-i-ching-or-book-of-changes","use":"edition listed as 1967 publication and 1968 copyright; rights not independently resolved"},
+ {"id":"SRC-777","url":"https://github.com/beemo88-cmyk/open_777/blob/master/docs/liber_777.csv","git_blob":"c30eee89e1988ff42946a14d4ad0595525dc2158","tree_sha":"cfc4c853f08c439cb8ca4c6559f43ecd62f1f24b","use":"source attestation of Column 46"}
+]

@@ -1,0 +1,6 @@
+{
+ "version":"0.1.0",
+ "entities":{"Hexagram":{"identifier":"King Wen index","fields":["symbol","binary","chinese","pinyin","source_english_label","source_od"]},"Trigram":{"identifier":"three-bit top-to-bottom pattern"},"RNA codon":{"identifier":"three-base RNA sequence"},"Amino acid":{"identifier":"standard-code one-letter abbreviation or * for stop"},"777 attestation":{"identifier":"source category + column + blob"},"Evidence":{"identifier":"content-derived evidence id"}},
+ "relationships":{"upper_trigram":"Hexagram → Trigram","lower_trigram":"Hexagram → Trigram","complement":"Hexagram ↔ Hexagram","reverse":"Hexagram ↔ Hexagram","swap_trigrams":"Hexagram ↔ Hexagram","single_line_change":"Hexagram ↔ Hexagram","experimental_mapping":"Hexagram → RNA codon (arbitrary)","standard_code_translation":"RNA codon → Amino acid/stop (standard code)","candidate_trigram":"777 attestation → Trigram (review required)"},
+ "policy":"Do not equate a 777 category with a King Wen number or a mathematical mapping with a scientific or historical relationship."
+}

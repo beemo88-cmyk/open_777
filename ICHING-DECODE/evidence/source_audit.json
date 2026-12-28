@@ -1,0 +1,158 @@
+{
+  "source_tree": "3a398b51451cdd9632f87b43ca51be79a777b3e7",
+  "files": [
+    {
+      "path": ".gitignore",
+      "source_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verified_git_blob": true,
+      "verification_note": "empty blob reconstructed from tree metadata"
+    },
+    {
+      "path": "LICENSE",
+      "source_git_blob": "c98c9aecac898f44843a3684765dd3cac622faf2",
+      "size": 1067,
+      "sha256": "41bd3c666160c206cb26cebb5ee5bcfe01ecf67389d2671db51af72e9b0c40c3",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "README.md",
+      "source_git_blob": "40c7e8382b26a5aceaa110439da6e0184f68e8ea",
+      "size": 14743,
+      "sha256": "65d01cbdbe3477d485940dd0a82cb0b109459e800b560aaea97801ae668e2ab9",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "create_data.ipynb",
+      "source_git_blob": "30a54fee4568757afcac45a656aab99509307a3d",
+      "size": 22323,
+      "sha256": "27793a5fe6cdc2e86fd381724d3bc426960c3e58060ad64f0f759ee6e3ea036d",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "data/clean_up_iching.ts",
+      "source_git_blob": "e1ad7caccfc5b83ce63b048a0ef4bc05b797afc2",
+      "size": 2011,
+      "sha256": "575a7c111cc76243dbf7a7e8e42efd3db098ca7fffd0fc21ad54626fce14d39b",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "data/i-ching-basic.js",
+      "source_git_blob": "5c573271a2dcca36f5794b26dbe8f18a7c825e73",
+      "size": 7808,
+      "sha256": "68b9e6c4e66192f3ef2713bf70db903c2c4c2a293bf18f835da9a43ffeaf47b2",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "data/iching_wilhelm_translation.csv",
+      "source_git_blob": "812964c532b8360fb3542d8bb59eddc5e0762888",
+      "size": 398439,
+      "sha256": "97a5aa2cfa24a3aa844679874abd59091f4471687ce911b85f1834a263b46a85",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "data/iching_wilhelm_translation.js",
+      "source_git_blob": "0ca6a128a97a52849c6bf3500a9da470c18b71eb",
+      "size": 408307,
+      "sha256": "3bfba60e45d61ed9b7de78920b1c30d16b2e1d15b153d197183d49a33021cf0a",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "data/iching_willhelm_markdown.md",
+      "source_git_blob": "1eb6f6cdbe08ed4852e463f1fab58d3c8e2a3bb8",
+      "size": 392752,
+      "sha256": "ee440f1f5275f52100f00e8831b6e0a61d86f8e2f8af652adce2159c9a26ccf1",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    },
+    {
+      "path": "iching_wheel.jpg",
+      "source_git_blob": "220505c5d864e85ab6449d4394201b7f8d930df3",
+      "size": 103518,
+      "sha256": "1648c4cf83881baad35beb8e5a26d8406ec183e5bb6464801eb9c22ced51c0b7",
+      "verified_git_blob": true,
+      "verification_note": "retrieved bytes"
+    }
+  ],
+  "records": 64,
+  "basic_records": 64,
+  "unique_patterns": 64,
+  "unicode_mismatches": [],
+  "distinct_od": 64,
+  "js_binary_types": {
+    "int": 32,
+    "str": 32
+  },
+  "csv_rows": 64,
+  "csv_column_widths": {
+    "13": 64
+  },
+  "csv_js_raw_differences": {
+    "binary": 32,
+    "english": 26
+  },
+  "csv_binary_mismatches_after_normalization": [],
+  "line_entries": 384,
+  "missing_lines": [],
+  "empty_line_fields": [],
+  "extra_lines": [],
+  "base_vs_full_mismatches": [],
+  "missing_markdown_images": [
+    "./img/en-ch-1.jpg",
+    "./img/en-ch-2.jpg"
+  ],
+  "notebook_static_issue": "json.load reads i-ching-basic.js despite export default and trailing JS comma; notebook not executed",
+  "notebook_cells": 22,
+  "wheel": {
+    "sha256": "1648c4cf83881baad35beb8e5a26d8406ec183e5bb6464801eb9c22ced51c0b7",
+    "bytes": 103518,
+    "jfif": true,
+    "dimensions": {
+      "width": 600,
+      "height": 586,
+      "components": 3,
+      "progressive": true
+    },
+    "pre_scan_segments": [
+      {
+        "marker": "FFE0",
+        "length": 16
+      },
+      {
+        "marker": "FFDB",
+        "length": 67
+      },
+      {
+        "marker": "FFDB",
+        "length": 67
+      },
+      {
+        "marker": "FFC2",
+        "length": 17
+      },
+      {
+        "marker": "FFC4",
+        "length": 28
+      },
+      {
+        "marker": "FFC4",
+        "length": 27
+      },
+      {
+        "marker": "SOS",
+        "offset": 236
+      }
+    ],
+    "eoi_at_end": true,
+    "bytes_after_last_eoi": 0,
+    "scope": "header and terminal marker only; not exhaustive metadata or steganography"
+  }
+}

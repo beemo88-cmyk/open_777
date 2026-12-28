@@ -1,0 +1,89 @@
+[
+  {
+    "hex": 3,
+    "symbol": "䷂",
+    "codepoint": "U+4DC2",
+    "unicode_name": "HEXAGRAM FOR DIFFICULTY AT THE BEGINNING",
+    "chinese": "屯",
+    "pinyin": "zhūn",
+    "source_english_label": "Beginning",
+    "binary": "010001",
+    "source_od": 50,
+    "upper_trigram": "water",
+    "lower_trigram": "thunder",
+    "source_blob": "5c573271a2dcca36f5794b26dbe8f18a7c825e73",
+    "experimental_codon": {
+      "rna": "CAC",
+      "aa": "H",
+      "status": "arbitrary mapping"
+    },
+    "relationships": [
+      {
+        "source": 3,
+        "relation": "complement",
+        "target": 50
+      },
+      {
+        "source": 3,
+        "relation": "reverse",
+        "target": 4
+      },
+      {
+        "source": 3,
+        "relation": "swap_trigrams",
+        "target": 40
+      },
+      {
+        "source": 3,
+        "relation": "single_line_change",
+        "target": 8,
+        "line": 1
+      },
+      {
+        "source": 3,
+        "relation": "single_line_change",
+        "target": 60,
+        "line": 2
+      },
+      {
+        "source": 3,
+        "relation": "single_line_change",
+        "target": 63,
+        "line": 3
+      },
+      {
+        "source": 3,
+        "relation": "single_line_change",
+        "target": 17,
+        "line": 4
+      },
+      {
+        "source": 3,
+        "relation": "single_line_change",
+        "target": 24,
+        "line": 5
+      },
+      {
+        "source": 3,
+        "relation": "single_line_change",
+        "target": 42,
+        "line": 6
+      },
+      {
+        "source": 4,
+        "relation": "reverse",
+        "target": 3
+      },
+      {
+        "source": 40,
+        "relation": "swap_trigrams",
+        "target": 3
+      },
+      {
+        "source": 50,
+        "relation": "complement",
+        "target": 3
+      }
+    ]
+  }
+]

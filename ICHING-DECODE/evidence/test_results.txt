@@ -1,0 +1,21 @@
+test_01_patterns (test_lab.TestLab.test_01_patterns) ... ok
+test_02_types (test_lab.TestLab.test_02_types) ... ok
+test_03_invalid (test_lab.TestLab.test_03_invalid) ... ok
+test_04_unicode (test_lab.TestLab.test_04_unicode) ... ok
+test_05_orientation (test_lab.TestLab.test_05_orientation) ... ok
+test_06_complement (test_lab.TestLab.test_06_complement) ... ok
+test_07_reverse (test_lab.TestLab.test_07_reverse) ... ok
+test_08_swap (test_lab.TestLab.test_08_swap) ... ok
+test_09_neighbors (test_lab.TestLab.test_09_neighbors) ... ok
+test_10_symmetries (test_lab.TestLab.test_10_symmetries) ... ok
+test_11_codon_bijection (test_lab.TestLab.test_11_codon_bijection) ... ok
+test_12_codon_reference (test_lab.TestLab.test_12_codon_reference) ... ok
+test_13_source_audit (test_lab.TestLab.test_13_source_audit) ... ok
+test_14_bridge (test_lab.TestLab.test_14_bridge) ... ok
+test_15_database (test_lab.TestLab.test_15_database) ... ok
+test_16_visuals (test_lab.TestLab.test_16_visuals) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.027s
+
+OK

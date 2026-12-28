@@ -1,0 +1,79 @@
+[
+  {
+    "hex": 2,
+    "symbol": "䷁",
+    "codepoint": "U+4DC1",
+    "unicode_name": "HEXAGRAM FOR THE RECEPTIVE EARTH",
+    "chinese": "坤",
+    "pinyin": "kūn",
+    "source_english_label": "Responding",
+    "binary": "000000",
+    "source_od": 1,
+    "upper_trigram": "earth",
+    "lower_trigram": "earth",
+    "source_blob": "5c573271a2dcca36f5794b26dbe8f18a7c825e73",
+    "experimental_codon": {
+      "rna": "AAA",
+      "aa": "K",
+      "status": "arbitrary mapping"
+    },
+    "relationships": [
+      {
+        "source": 1,
+        "relation": "complement",
+        "target": 2
+      },
+      {
+        "source": 2,
+        "relation": "complement",
+        "target": 1
+      },
+      {
+        "source": 2,
+        "relation": "reverse",
+        "target": 2
+      },
+      {
+        "source": 2,
+        "relation": "swap_trigrams",
+        "target": 2
+      },
+      {
+        "source": 2,
+        "relation": "single_line_change",
+        "target": 24,
+        "line": 1
+      },
+      {
+        "source": 2,
+        "relation": "single_line_change",
+        "target": 7,
+        "line": 2
+      },
+      {
+        "source": 2,
+        "relation": "single_line_change",
+        "target": 15,
+        "line": 3
+      },
+      {
+        "source": 2,
+        "relation": "single_line_change",
+        "target": 16,
+        "line": 4
+      },
+      {
+        "source": 2,
+        "relation": "single_line_change",
+        "target": 8,
+        "line": 5
+      },
+      {
+        "source": 2,
+        "relation": "single_line_change",
+        "target": 23,
+        "line": 6
+      }
+    ]
+  }
+]
